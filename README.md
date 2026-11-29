@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0896-monotonic-array](https://github.com/drishtishah24/DSA-questions/tree/master/0896-monotonic-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/drishtishah24/DSA-questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1572-matrix-diagonal-sum](https://github.com/drishtishah24/DSA-questions/tree/master/1572-matrix-diagonal-sum) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/drishtishah24/DSA-questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2460-apply-operations-to-an-array](https://github.com/drishtishah24/DSA-questions/tree/master/2460-apply-operations-to-an-array) |
 ## Matrix
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/drishtishah24/DSA-questions/tree/master/0680-valid-palindrome-ii) |
 | [1496-path-crossing](https://github.com/drishtishah24/DSA-questions/tree/master/1496-path-crossing) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/drishtishah24/DSA-questions/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/drishtishah24/DSA-questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/drishtishah24/DSA-questions/tree/master/2957-remove-adjacent-almost-equal-characters) |
 ## Two Pointers
 |  |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/drishtishah24/DSA-questions/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/drishtishah24/DSA-questions/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/drishtishah24/DSA-questions/tree/master/0977-squares-of-a-sorted-array) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/drishtishah24/DSA-questions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2460-apply-operations-to-an-array](https://github.com/drishtishah24/DSA-questions/tree/master/2460-apply-operations-to-an-array) |
 ## Math
 |  |
